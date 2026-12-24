@@ -146,6 +146,7 @@ Los datos de la red viven en **`js/aliados-data.js`** — nunca en el HTML. Al i
 
 ## Notas de diseño
 
+- **Al cambiar CSS o JS:** los enlaces a `css/styles.css` y `js/*.js` llevan una versión (`?v=20261223`). Si editas esos archivos, cambia ese número en todos los HTML (buscar y reemplazar). Así los visitantes que ya entraron no ven la página nueva con los estilos viejos guardados en su teléfono.
 - **Paleta:** negro carbón `#0C0F10`, gris claro `#EEEFF1`, blanco `#FFFFFF`, acento teal `#0FBFA6`. Para texto teal sobre fondo claro se usa `#0A6F60`, que sí tiene contraste suficiente. Definida como variables CSS al inicio de `css/styles.css` (`:root`) — cámbiala ahí si quieres ajustar la marca.
 - **Tipografía:** Playfair Display (títulos y cifras) e Inter (cuerpo y UI), cargadas desde Google Fonts.
 - **Tarjetas solo donde hacen falta:** la información se separa con líneas (`.puntos` / `.punto`); las tarjetas (`.tarjeta`) quedan para formularios, resultados y precios.
