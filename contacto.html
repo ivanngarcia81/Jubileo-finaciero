@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -34,7 +34,7 @@
   <header class="header">
     <div class="contenedor header__inner">
       <a class="logo" href="index.html" aria-label="Jubileo Financiero — Inicio">
-        <img class="logo__icono" src="img/logo-jf.png" alt="" width="34" height="34">
+        <img class="logo__icono" src="img/logo-jf-claro.png" alt="" width="38" height="37">
         Jubileo Financiero
       </a>
       <button class="hamburguesa" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú de navegación">
@@ -44,15 +44,22 @@
       </button>
       <nav class="nav" id="nav-principal" aria-label="Navegación principal">
         <ul class="nav__lista">
-          <li><a class="nav__enlace" href="index.html">Inicio</a></li>
           <li><a class="nav__enlace" href="sobre-mi.html">Sobre mí</a></li>
           <li><a class="nav__enlace" href="servicios.html">Servicios</a></li>
-          <li><a class="nav__enlace" href="herramientas.html">Herramientas</a></li>
           <li><a class="nav__enlace" href="iglesias.html">Iglesias</a></li>
-          <li><a class="nav__enlace" href="aliados.html">Red de aliados</a></li>
-          <li><a class="nav__enlace" href="blog.html">Blog</a></li>
+          <li class="nav__grupo">
+            <button class="nav__recursos" type="button" aria-expanded="false" aria-controls="nav-recursos">
+              Recursos
+              <svg width="11" height="7" viewBox="0 0 11 7" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1l4.5 4.5L10 1"/></svg>
+            </button>
+            <ul class="nav__sub" id="nav-recursos">
+              <li><a class="nav__enlace" href="herramientas.html">Herramientas</a></li>
+              <li><a class="nav__enlace" href="blog.html">Blog</a></li>
+              <li><a class="nav__enlace" href="aliados.html">Red de aliados</a></li>
+            </ul>
+          </li>
           <li><a class="nav__enlace" href="contacto.html" aria-current="page">Contacto</a></li>
-          <li class="nav__cta"><a class="boton boton--primario" href="#agendar">Agenda tu consulta gratis</a></li>
+          <li class="nav__cta"><a class="boton boton--teal" href="#agendar">Agendar</a></li>
         </ul>
       </nav>
     </div>
@@ -61,11 +68,12 @@
   <main id="contenido">
 
     <!-- ===== Encabezado de página ===== -->
-    <section class="hero">
+    <section class="hero hero--interior">
       <div class="contenedor">
-        <span class="etiqueta etiqueta--teal">Contacto</span>
-        <h1>Conversemos sobre tu <span class="hero__destacado">próximo paso</span></h1>
-        <p class="hero__texto">¿Tienes preguntas antes de agendar? Escríbeme con confianza. Y si ya estás listo, elige tu horario directamente en el calendario.</p>
+        <h1>Conversemos sobre tu próximo paso</h1>
+        <div class="hero__lado">
+          <p class="hero__texto">¿Tienes preguntas antes de agendar? Escríbeme con confianza. Y si ya estás listo, elige tu horario directamente en el calendario.</p>
+        </div>
       </div>
     </section>
 
@@ -143,8 +151,7 @@
     <!-- ===== Agendamiento (Acuity) ===== -->
     <section class="seccion seccion--blanca" id="agendar">
       <div class="contenedor">
-        <div class="seccion__encabezado seccion__encabezado--centrado">
-          <span class="etiqueta">Agenda en línea</span>
+        <div class="seccion__encabezado">
           <h2>Elige tu horario</h2>
           <p>Selecciona el tipo de sesión, el día y la hora. Recibirás la confirmación por correo al instante.</p>
         </div>
@@ -166,7 +173,7 @@
       <div class="footer__rejilla">
         <div>
           <p class="footer__marca">
-            <img class="footer__logo" src="img/logo-jf-claro.png" alt="" width="30" height="30">
+            <img class="footer__logo" src="img/logo-jf-claro.png" alt="" width="34" height="33">
             Jubileo Financiero
           </p>
           <p>Coaching financiero personal en español. Un plan probado para salir de deudas, presupuestar con propósito y construir libertad.</p>
@@ -174,7 +181,6 @@
         <nav aria-label="Navegación">
           <h2 class="footer__titulo">Navegación</h2>
           <ul class="footer__lista">
-            <li><a href="index.html">Inicio</a></li>
             <li><a href="sobre-mi.html">Sobre mí</a></li>
             <li><a href="servicios.html">Servicios</a></li>
             <li><a href="iglesias.html">Iglesias</a></li>
@@ -189,13 +195,6 @@
             <li><a href="aliados.html">Red de aliados</a></li>
           </ul>
         </nav>
-        <nav aria-label="Legal">
-          <h2 class="footer__titulo">Legal</h2>
-          <ul class="footer__lista footer__lista--legal">
-            <li><a href="privacidad.html">Aviso de privacidad</a></li>
-            <li><a href="terminos.html">Términos del servicio</a></li>
-          </ul>
-        </nav>
         <div>
           <h2 class="footer__titulo">Contacto</h2>
           <ul class="footer__lista">
@@ -205,8 +204,13 @@
           </ul>
         </div>
       </div>
-      <p class="footer__descargo">Jubileo Financiero es una práctica independiente. Iván García es un coach financiero entrenado por Ramsey Solutions, pero no es empleado de Ramsey Solutions ni habla en su nombre.</p>
-      <p class="footer__copy">© <span id="anio-actual">2026</span> Jubileo Financiero. Todos los derechos reservados.</p>
+      <div class="footer__final">
+        <p class="footer__descargo">Jubileo Financiero es una práctica independiente. Iván García es un coach financiero entrenado por Ramsey Solutions, pero no es empleado de Ramsey Solutions ni habla en su nombre.</p>
+        <div class="footer__copy">
+          <p>© <span id="anio-actual">2026</span> Jubileo Financiero. Todos los derechos reservados.</p>
+          <p class="footer__legal"><a href="privacidad.html">Aviso de privacidad</a> <a href="terminos.html">Términos del servicio</a></p>
+        </div>
+      </div>
     </div>
   </footer>
 

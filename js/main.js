@@ -1,5 +1,5 @@
 /* Jubileo Financiero — JavaScript principal
-   Menú hamburguesa accesible + año dinámico en el footer. */
+   Menú hamburguesa accesible + submenú "Recursos" + año dinámico en el footer. */
 
 (function () {
   "use strict";
@@ -34,6 +34,34 @@
         boton.setAttribute("aria-expanded", "false");
         nav.classList.remove("nav--abierta");
       }
+    });
+  }
+
+  // Submenú "Recursos" (solo en computadora; en teléfono sus enlaces ya están a la vista)
+  var recursos = document.querySelector(".nav__recursos");
+
+  if (recursos) {
+    var grupo = recursos.parentNode;
+    var abrirRecursos = function (abrir) {
+      recursos.setAttribute("aria-expanded", String(abrir));
+    };
+
+    recursos.addEventListener("click", function () {
+      abrirRecursos(recursos.getAttribute("aria-expanded") !== "true");
+    });
+
+    // Se cierra con Escape, al hacer clic fuera o al salir con el teclado
+    document.addEventListener("keydown", function (evento) {
+      if (evento.key === "Escape" && recursos.getAttribute("aria-expanded") === "true") {
+        abrirRecursos(false);
+        recursos.focus();
+      }
+    });
+    document.addEventListener("click", function (evento) {
+      if (!grupo.contains(evento.target)) abrirRecursos(false);
+    });
+    grupo.addEventListener("focusout", function (evento) {
+      if (evento.relatedTarget && !grupo.contains(evento.relatedTarget)) abrirRecursos(false);
     });
   }
 

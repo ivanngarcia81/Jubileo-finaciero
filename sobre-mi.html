@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -34,7 +34,7 @@
   <header class="header">
     <div class="contenedor header__inner">
       <a class="logo" href="index.html" aria-label="Jubileo Financiero — Inicio">
-        <img class="logo__icono" src="img/logo-jf.png" alt="" width="34" height="34">
+        <img class="logo__icono" src="img/logo-jf-claro.png" alt="" width="38" height="37">
         Jubileo Financiero
       </a>
       <button class="hamburguesa" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú de navegación">
@@ -44,15 +44,22 @@
       </button>
       <nav class="nav" id="nav-principal" aria-label="Navegación principal">
         <ul class="nav__lista">
-          <li><a class="nav__enlace" href="index.html">Inicio</a></li>
           <li><a class="nav__enlace" href="sobre-mi.html" aria-current="page">Sobre mí</a></li>
           <li><a class="nav__enlace" href="servicios.html">Servicios</a></li>
-          <li><a class="nav__enlace" href="herramientas.html">Herramientas</a></li>
           <li><a class="nav__enlace" href="iglesias.html">Iglesias</a></li>
-          <li><a class="nav__enlace" href="aliados.html">Red de aliados</a></li>
-          <li><a class="nav__enlace" href="blog.html">Blog</a></li>
+          <li class="nav__grupo">
+            <button class="nav__recursos" type="button" aria-expanded="false" aria-controls="nav-recursos">
+              Recursos
+              <svg width="11" height="7" viewBox="0 0 11 7" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1l4.5 4.5L10 1"/></svg>
+            </button>
+            <ul class="nav__sub" id="nav-recursos">
+              <li><a class="nav__enlace" href="herramientas.html">Herramientas</a></li>
+              <li><a class="nav__enlace" href="blog.html">Blog</a></li>
+              <li><a class="nav__enlace" href="aliados.html">Red de aliados</a></li>
+            </ul>
+          </li>
           <li><a class="nav__enlace" href="contacto.html">Contacto</a></li>
-          <li class="nav__cta"><a class="boton boton--primario" href="contacto.html#agendar">Agenda tu consulta gratis</a></li>
+          <li class="nav__cta"><a class="boton boton--teal" href="contacto.html#agendar">Agendar</a></li>
         </ul>
       </nav>
     </div>
@@ -61,42 +68,26 @@
   <main id="contenido">
 
     <!-- ===== Hero ===== -->
-    <section class="hero">
-      <div class="contenedor hero__inner">
-        <div>
-          <span class="etiqueta etiqueta--teal">Sobre mí</span>
-          <h1>Hola, soy <span class="hero__destacado">Iván García</span></h1>
-          <p class="hero__texto">Coach financiero entrenado por Ramsey Solutions. Ayudo a familias hispanas a salir de deudas y tomar control de su dinero — porque yo también estuve donde tú estás hoy.</p>
-          <div class="hero__acciones">
-            <a class="boton boton--primario" href="contacto.html#agendar">Agenda tu consulta gratis</a>
-          </div>
-        </div>
-        <!-- La foto del coach vive en img/foto-coach.jpg. La imagen se apila
-             encima del marcador y lo cubre; si el archivo no existe, la imagen
-             se oculta (onerror) y el marcador queda visible. -->
-        <div class="hero__tarjeta" style="padding: 0; overflow: hidden; min-height: 460px; position: relative;">
-          <div aria-hidden="true" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;">
-            <svg width="140" height="140" viewBox="0 0 140 140" fill="none">
-              <circle cx="70" cy="70" r="68" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
-              <circle cx="70" cy="52" r="24" fill="rgba(15,191,166,0.35)"/>
-              <path d="M28 118 C 28 90, 112 90, 112 118" fill="rgba(15,191,166,0.35)"/>
-              <text x="70" y="134" text-anchor="middle" fill="#8A9094" font-size="10" font-family="sans-serif">Tu foto aquí</text>
-            </svg>
-          </div>
-          <img src="img/foto-coach.jpg"
-               alt="Iván García, coach financiero de Jubileo Financiero"
-               style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%;"
-               onerror="this.hidden = true;">
-        </div>
+    <section class="portada">
+      <!-- La foto del coach vive en img/foto-coach.jpg. Para cambiarla, reemplaza
+           el archivo manteniendo el mismo nombre. -->
+      <div class="portada__foto">
+        <img src="img/foto-coach.jpg" alt="Iván García, coach financiero de Jubileo Financiero" width="1086" height="1448">
+      </div>
+      <div class="portada__texto">
+        <h1>Hola, soy Iván García</h1>
+        <p class="hero__texto">Coach financiero entrenado por Ramsey Solutions. Ayudo a familias hispanas a salir de deudas y tomar control de su dinero — porque yo también estuve donde tú estás hoy.</p>
+        <a class="boton boton--teal" href="contacto.html#agendar">Agenda tu consulta gratis</a>
       </div>
     </section>
 
     <!-- ===== Mi historia ===== -->
-    <section class="seccion">
-      <div class="contenedor">
-        <article class="articulo" style="margin: 0 auto;">
-          <span class="etiqueta">Mi historia</span>
-          <h2 style="margin-top: 0.25rem;">Esta misión es personal</h2>
+    <section class="seccion seccion--blanca">
+      <div class="contenedor bloque">
+        <div class="seccion__encabezado">
+          <h2>Esta misión es personal</h2>
+        </div>
+        <article class="historia">
           <p>Durante mucho tiempo, mi relación con el dinero no fue buena. Gastaba más de lo que ganaba, vivía al día, y las tarjetas de crédito se habían convertido en mi forma normal de comprar: en lugar de pagar en efectivo, todo iba a crédito. Hoy puedo llamar a eso por su nombre: era una forma de esclavitud.</p>
           <p>El punto de quiebre llegó cuando me di cuenta de que el tiempo pasaba y mi situación financiera solo empeoraba. Estaba atrapado en un círculo repetitivo: ganar, deber, pagar y volver a deber. Hasta que un día, navegando por YouTube, encontré el programa de Dave Ramsey. Fue de una ayuda enorme: ahí aprendí que salir de deudas no depende de ganar más, sino de tener un plan claro y cambiar el comportamiento — y paso a paso aprendí a salir de ellas.</p>
           <p>Decidí hacerme coach financiero porque veo a muchas personas atrapadas por las deudas, sin el conocimiento financiero ni la disciplina para manejar su dinero, y sin saber cómo salir. Yo estuve ahí, y sé que con un plan claro sí se puede. Por eso me entrené como coach financiero con Ramsey Solutions: para acompañar a otros a encontrar la misma salida que yo encontré.</p>
@@ -106,31 +97,21 @@
     </section>
 
     <!-- ===== Formación y enfoque ===== -->
-    <section class="seccion seccion--blanca">
+    <section class="seccion">
       <div class="contenedor">
         <div class="seccion__encabezado">
-          <span class="etiqueta">Formación y enfoque</span>
           <h2>Preparación seria para un acompañamiento serio</h2>
         </div>
-        <div class="rejilla rejilla--3">
-          <div class="tarjeta">
-            <span class="tarjeta__icono" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-            </span>
+        <div class="puntos puntos--3">
+          <div class="punto">
             <h3>Entrenado por Ramsey Solutions</h3>
             <p>Formado como coach financiero por Ramsey Solutions, la organización detrás de los 7 pasos de bebé que han guiado a millones de familias.</p>
           </div>
-          <div class="tarjeta">
-            <span class="tarjeta__icono" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            </span>
+          <div class="punto">
             <h3>En tu idioma y tu cultura</h3>
             <p>El coaching es completamente en español y entiende nuestra realidad: las remesas, la familia extendida, los negocios propios y la fe como parte de la vida financiera.</p>
           </div>
-          <div class="tarjeta">
-            <span class="tarjeta__icono" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
-            </span>
+          <div class="punto">
             <h3>Sin conflictos de interés</h3>
             <p>No vendo seguros, inversiones ni productos financieros. No gano comisiones por recomendarte nada. Mi único compromiso es contigo y con tu plan.</p>
           </div>
@@ -139,12 +120,13 @@
     </section>
 
     <!-- ===== CTA final ===== -->
-    <section class="seccion--oscura cta-final">
-      <div class="contenedor">
-        <span class="etiqueta etiqueta--teal">Conversemos</span>
+    <section class="cta-final">
+      <div class="contenedor dos dos--abajo">
         <h2>Tu historia también puede cambiar</h2>
-        <p>Agenda tu sesión inicial y demos juntos el primer paso hacia tu libertad financiera.</p>
-        <a class="boton boton--teal" href="contacto.html#agendar">Agenda tu consulta gratis</a>
+        <div>
+          <p>Agenda tu sesión inicial y demos juntos el primer paso hacia tu libertad financiera.</p>
+          <a class="boton boton--primario" href="contacto.html#agendar">Agenda tu consulta gratis</a>
+        </div>
       </div>
     </section>
 
@@ -156,7 +138,7 @@
       <div class="footer__rejilla">
         <div>
           <p class="footer__marca">
-            <img class="footer__logo" src="img/logo-jf-claro.png" alt="" width="30" height="30">
+            <img class="footer__logo" src="img/logo-jf-claro.png" alt="" width="34" height="33">
             Jubileo Financiero
           </p>
           <p>Coaching financiero personal en español. Un plan probado para salir de deudas, presupuestar con propósito y construir libertad.</p>
@@ -164,7 +146,6 @@
         <nav aria-label="Navegación">
           <h2 class="footer__titulo">Navegación</h2>
           <ul class="footer__lista">
-            <li><a href="index.html">Inicio</a></li>
             <li><a href="sobre-mi.html">Sobre mí</a></li>
             <li><a href="servicios.html">Servicios</a></li>
             <li><a href="iglesias.html">Iglesias</a></li>
@@ -179,13 +160,6 @@
             <li><a href="aliados.html">Red de aliados</a></li>
           </ul>
         </nav>
-        <nav aria-label="Legal">
-          <h2 class="footer__titulo">Legal</h2>
-          <ul class="footer__lista footer__lista--legal">
-            <li><a href="privacidad.html">Aviso de privacidad</a></li>
-            <li><a href="terminos.html">Términos del servicio</a></li>
-          </ul>
-        </nav>
         <div>
           <h2 class="footer__titulo">Contacto</h2>
           <ul class="footer__lista">
@@ -195,8 +169,13 @@
           </ul>
         </div>
       </div>
-      <p class="footer__descargo">Jubileo Financiero es una práctica independiente. Iván García es un coach financiero entrenado por Ramsey Solutions, pero no es empleado de Ramsey Solutions ni habla en su nombre.</p>
-      <p class="footer__copy">© <span id="anio-actual">2026</span> Jubileo Financiero. Todos los derechos reservados.</p>
+      <div class="footer__final">
+        <p class="footer__descargo">Jubileo Financiero es una práctica independiente. Iván García es un coach financiero entrenado por Ramsey Solutions, pero no es empleado de Ramsey Solutions ni habla en su nombre.</p>
+        <div class="footer__copy">
+          <p>© <span id="anio-actual">2026</span> Jubileo Financiero. Todos los derechos reservados.</p>
+          <p class="footer__legal"><a href="privacidad.html">Aviso de privacidad</a> <a href="terminos.html">Términos del servicio</a></p>
+        </div>
+      </div>
     </div>
   </footer>
 

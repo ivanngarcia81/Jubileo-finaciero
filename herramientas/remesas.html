@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
@@ -34,7 +34,7 @@
   <header class="header">
     <div class="contenedor header__inner">
       <a class="logo" href="../index.html" aria-label="Jubileo Financiero — Inicio">
-        <img class="logo__icono" src="../img/logo-jf.png" alt="" width="34" height="34">
+        <img class="logo__icono" src="../img/logo-jf-claro.png" alt="" width="38" height="37">
         Jubileo Financiero
       </a>
       <button class="hamburguesa" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú de navegación">
@@ -44,15 +44,22 @@
       </button>
       <nav class="nav" id="nav-principal" aria-label="Navegación principal">
         <ul class="nav__lista">
-          <li><a class="nav__enlace" href="../index.html">Inicio</a></li>
           <li><a class="nav__enlace" href="../sobre-mi.html">Sobre mí</a></li>
           <li><a class="nav__enlace" href="../servicios.html">Servicios</a></li>
-          <li><a class="nav__enlace" href="../herramientas.html" aria-current="page">Herramientas</a></li>
           <li><a class="nav__enlace" href="../iglesias.html">Iglesias</a></li>
-          <li><a class="nav__enlace" href="../aliados.html">Red de aliados</a></li>
-          <li><a class="nav__enlace" href="../blog.html">Blog</a></li>
+          <li class="nav__grupo nav__grupo--actual">
+            <button class="nav__recursos" type="button" aria-expanded="false" aria-controls="nav-recursos">
+              Recursos
+              <svg width="11" height="7" viewBox="0 0 11 7" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1l4.5 4.5L10 1"/></svg>
+            </button>
+            <ul class="nav__sub" id="nav-recursos">
+              <li><a class="nav__enlace" href="../herramientas.html" aria-current="page">Herramientas</a></li>
+              <li><a class="nav__enlace" href="../blog.html">Blog</a></li>
+              <li><a class="nav__enlace" href="../aliados.html">Red de aliados</a></li>
+            </ul>
+          </li>
           <li><a class="nav__enlace" href="../contacto.html">Contacto</a></li>
-          <li class="nav__cta"><a class="boton boton--primario" href="../contacto.html#agendar">Agenda tu consulta gratis</a></li>
+          <li class="nav__cta"><a class="boton boton--teal" href="../contacto.html#agendar">Agendar</a></li>
         </ul>
       </nav>
     </div>
@@ -60,11 +67,13 @@
 
   <main id="contenido">
 
-    <section class="hero">
+    <section class="hero hero--interior">
       <div class="contenedor">
         <span class="etiqueta etiqueta--teal">Herramientas · Calculadora</span>
-        <h1>Planificador de remesas <span class="hero__destacado">inteligente</span></h1>
-        <p class="hero__texto">Enviar dinero a tu familia es un acto de amor y uno de los valores más hermosos de nuestra cultura. Esta herramienta no te dice que dejes de ayudar — te ayuda a hacerlo de forma sostenible, para que puedas seguir dando por muchos años más.</p>
+        <h1>Planificador de remesas inteligente</h1>
+        <div class="hero__lado">
+          <p class="hero__texto">Enviar dinero a tu familia es un acto de amor y uno de los valores más hermosos de nuestra cultura. Esta herramienta no te dice que dejes de ayudar — te ayuda a hacerlo de forma sostenible, para que puedas seguir dando por muchos años más.</p>
+        </div>
       </div>
     </section>
 
@@ -143,12 +152,13 @@
     </section>
 
     <!-- ===== CTA final ===== -->
-    <section class="seccion--oscura cta-final">
-      <div class="contenedor">
-        <span class="etiqueta etiqueta--teal">Hablemos con el corazón</span>
+    <section class="cta-final">
+      <div class="contenedor dos dos--abajo">
         <h2>Ayudar a tu familia y construir tu futuro no son enemigos</h2>
-        <p>En una sesión de coaching diseñamos un plan donde ambas cosas caben — con números reales y sin culpa.</p>
-        <a class="boton boton--teal" href="../contacto.html#agendar">Agenda tu consulta gratis</a>
+        <div>
+          <p>En una sesión de coaching diseñamos un plan donde ambas cosas caben — con números reales y sin culpa.</p>
+          <a class="boton boton--primario" href="../contacto.html#agendar">Agenda tu consulta gratis</a>
+        </div>
       </div>
     </section>
 
@@ -160,7 +170,7 @@
       <div class="footer__rejilla">
         <div>
           <p class="footer__marca">
-            <img class="footer__logo" src="../img/logo-jf-claro.png" alt="" width="30" height="30">
+            <img class="footer__logo" src="../img/logo-jf-claro.png" alt="" width="34" height="33">
             Jubileo Financiero
           </p>
           <p>Coaching financiero personal en español. Un plan probado para salir de deudas, presupuestar con propósito y construir libertad.</p>
@@ -168,7 +178,6 @@
         <nav aria-label="Navegación">
           <h2 class="footer__titulo">Navegación</h2>
           <ul class="footer__lista">
-            <li><a href="../index.html">Inicio</a></li>
             <li><a href="../sobre-mi.html">Sobre mí</a></li>
             <li><a href="../servicios.html">Servicios</a></li>
             <li><a href="../iglesias.html">Iglesias</a></li>
@@ -183,13 +192,6 @@
             <li><a href="../aliados.html">Red de aliados</a></li>
           </ul>
         </nav>
-        <nav aria-label="Legal">
-          <h2 class="footer__titulo">Legal</h2>
-          <ul class="footer__lista footer__lista--legal">
-            <li><a href="../privacidad.html">Aviso de privacidad</a></li>
-            <li><a href="../terminos.html">Términos del servicio</a></li>
-          </ul>
-        </nav>
         <div>
           <h2 class="footer__titulo">Contacto</h2>
           <ul class="footer__lista">
@@ -199,8 +201,13 @@
           </ul>
         </div>
       </div>
-      <p class="footer__descargo">Jubileo Financiero es una práctica independiente. Iván García es un coach financiero entrenado por Ramsey Solutions, pero no es empleado de Ramsey Solutions ni habla en su nombre.</p>
-      <p class="footer__copy">© <span id="anio-actual">2026</span> Jubileo Financiero. Todos los derechos reservados.</p>
+      <div class="footer__final">
+        <p class="footer__descargo">Jubileo Financiero es una práctica independiente. Iván García es un coach financiero entrenado por Ramsey Solutions, pero no es empleado de Ramsey Solutions ni habla en su nombre.</p>
+        <div class="footer__copy">
+          <p>© <span id="anio-actual">2026</span> Jubileo Financiero. Todos los derechos reservados.</p>
+          <p class="footer__legal"><a href="../privacidad.html">Aviso de privacidad</a> <a href="../terminos.html">Términos del servicio</a></p>
+        </div>
+      </div>
     </div>
   </footer>
 

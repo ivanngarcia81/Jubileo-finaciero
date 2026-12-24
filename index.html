@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json">
   {
@@ -51,7 +51,7 @@
   <header class="header">
     <div class="contenedor header__inner">
       <a class="logo" href="index.html" aria-label="Jubileo Financiero — Inicio">
-        <img class="logo__icono" src="img/logo-jf.png" alt="" width="34" height="34">
+        <img class="logo__icono" src="img/logo-jf-claro.png" alt="" width="38" height="37">
         Jubileo Financiero
       </a>
       <button class="hamburguesa" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú de navegación">
@@ -61,15 +61,22 @@
       </button>
       <nav class="nav" id="nav-principal" aria-label="Navegación principal">
         <ul class="nav__lista">
-          <li><a class="nav__enlace" href="index.html" aria-current="page">Inicio</a></li>
           <li><a class="nav__enlace" href="sobre-mi.html">Sobre mí</a></li>
           <li><a class="nav__enlace" href="servicios.html">Servicios</a></li>
-          <li><a class="nav__enlace" href="herramientas.html">Herramientas</a></li>
           <li><a class="nav__enlace" href="iglesias.html">Iglesias</a></li>
-          <li><a class="nav__enlace" href="aliados.html">Red de aliados</a></li>
-          <li><a class="nav__enlace" href="blog.html">Blog</a></li>
+          <li class="nav__grupo">
+            <button class="nav__recursos" type="button" aria-expanded="false" aria-controls="nav-recursos">
+              Recursos
+              <svg width="11" height="7" viewBox="0 0 11 7" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1l4.5 4.5L10 1"/></svg>
+            </button>
+            <ul class="nav__sub" id="nav-recursos">
+              <li><a class="nav__enlace" href="herramientas.html">Herramientas</a></li>
+              <li><a class="nav__enlace" href="blog.html">Blog</a></li>
+              <li><a class="nav__enlace" href="aliados.html">Red de aliados</a></li>
+            </ul>
+          </li>
           <li><a class="nav__enlace" href="contacto.html">Contacto</a></li>
-          <li class="nav__cta"><a class="boton boton--primario" href="contacto.html#agendar">Agenda tu consulta gratis</a></li>
+          <li class="nav__cta"><a class="boton boton--teal" href="contacto.html#agendar">Agendar</a></li>
         </ul>
       </nav>
     </div>
@@ -77,208 +84,209 @@
 
   <main id="contenido">
 
-    <!-- ===== Hero ===== -->
-    <section class="hero">
-      <div class="contenedor hero__inner">
-        <div>
-          <span class="etiqueta etiqueta--teal">Coaching financiero personal</span>
-          <h1>Sal de deudas y toma control de tu dinero con un <span class="hero__destacado">plan probado</span></h1>
-          <p class="hero__texto">Coaching uno a uno, en español, basado en los 7 pasos de bebé. Sin fórmulas mágicas: un plan claro, acompañamiento real y resultados que cambian tu historia financiera.</p>
-          <div class="hero__acciones">
-            <a class="boton boton--primario" href="contacto.html#agendar">Agenda tu consulta gratis</a>
-            <a class="boton boton--claro" href="servicios.html">Ver los paquetes</a>
-          </div>
+    <!-- ===== Portada ===== -->
+    <section class="portada">
+      <div class="portada__foto">
+        <img src="img/foto-coach.jpg" alt="Iván García, coach financiero, en su oficina" width="1086" height="1448" fetchpriority="high">
+        <p class="portada__pie"><strong>Iván García</strong> Coach financiero entrenado por Ramsey Solutions</p>
+      </div>
+      <div class="portada__texto">
+        <h1>Sal de deudas y toma control de tu dinero con un plan probado</h1>
+        <p class="hero__texto">Coaching uno a uno, en español, basado en los 7 pasos de bebé. Sin fórmulas mágicas: un plan claro, acompañamiento real y resultados que cambian tu historia financiera.</p>
+        <div class="hero__acciones">
+          <a class="boton boton--teal" href="contacto.html#agendar">Agenda tu consulta gratis</a>
+          <a class="hero__enlace" href="servicios.html#precios">Ver los paquetes</a>
         </div>
-        <div class="hero__tarjeta">
-          <span class="etiqueta">Ejemplo ilustrativo</span>
-          <p class="hero__cifra">$500<span>/mes</span></p>
-          <p class="hero__tarjeta-nota">Es lo que muchas familias descubren que ya tienen disponible al armar su primer presupuesto base cero: dinero que se iba sin rumbo y ahora ataca la deuda.</p>
-          <svg class="hero__grafico" viewBox="0 0 320 90" width="320" height="90" fill="none" aria-hidden="true">
-            <path d="M8 14 C 70 20, 110 42, 160 55 C 210 68, 260 76, 312 82" stroke="#0FBFA6" stroke-width="2.5" stroke-linecap="round"/>
-            <path d="M8 14 C 70 20, 110 42, 160 55 C 210 68, 260 76, 312 82 L 312 90 L 8 90 Z" fill="rgba(15,191,166,0.12)"/>
-            <circle cx="312" cy="82" r="4" fill="#0FBFA6"/>
-          </svg>
-          <p class="hero__tarjeta-pie">Escenario ilustrativo, no una promesa de resultados. Cada situación es distinta.</p>
-        </div>
+        <p class="portada__nota">30 minutos, por videollamada y sin compromiso.</p>
       </div>
     </section>
 
-    <!-- ===== Propuesta de valor ===== -->
+    <!-- ===== Presentación y propuesta de valor ===== -->
     <section class="seccion seccion--blanca">
-      <div class="contenedor">
-        <div class="rejilla rejilla--3">
-          <div class="tarjeta">
-            <h3>En tu idioma</h3>
+      <div class="contenedor dos">
+        <div>
+          <p class="declaracion">No vendo productos financieros ni recibo comisiones: mi único trabajo es que tú tengas un plan y lo sostengas.</p>
+          <p>Trabajo uno a uno, por videollamada, con familias hispanas en Nueva Jersey y en todo Estados Unidos.</p>
+          <p><a class="enlace" href="sobre-mi.html">Conoce mi historia</a></p>
+        </div>
+        <div class="puntos puntos--1">
+          <div class="punto">
+            <h2 class="punto__titulo">En tu idioma</h2>
             <p>Coaching en español, con contexto para familias hispanas.</p>
           </div>
-          <div class="tarjeta">
-            <h3>Sin conflicto de interés</h3>
-            <p>No vendo seguros, inversiones ni créditos, y no recibo comisiones.</p>
+          <div class="punto">
+            <h2 class="punto__titulo">Sin conflicto de interés</h2>
+            <p>No vendo seguros, inversiones ni créditos.</p>
           </div>
-          <div class="tarjeta">
-            <h3>Coach certificado</h3>
+          <div class="punto">
+            <h2 class="punto__titulo">Coach certificado</h2>
             <p>Entrenado por Ramsey Solutions.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== pasos de bebé ===== -->
-    <section class="seccion">
+    <!-- ===== Los 7 pasos de bebé ===== -->
+    <section class="seccion seccion--escalera">
       <div class="contenedor">
-        <div class="seccion__encabezado">
-          <span class="etiqueta">El método</span>
+        <div class="dos dos--abajo escalera__encabezado">
           <h2>Los 7 pasos de bebé: un camino claro, paso a paso</h2>
           <p>Los pasos de bebé son un plan secuencial y probado por millones de familias. No intentas todo a la vez: dominas un paso y avanzas al siguiente.</p>
         </div>
-        <ol class="pasos">
-          <li class="pasos__item">
+        <ol class="escalera">
+          <li class="escalera__paso">
             <div>
-              <strong>Ahorra $1,000 de fondo inicial de emergencia</strong>
+              <h3>Ahorra $1,000 de fondo inicial de emergencia</h3>
               <p>Un colchón básico para que los imprevistos no te devuelvan a las deudas.</p>
             </div>
+            <span class="escalera__barra" aria-hidden="true">1</span>
           </li>
-          <li class="pasos__item">
+          <li class="escalera__paso">
             <div>
-              <strong>Paga todas tus deudas con la bola de nieve</strong>
+              <h3>Paga todas tus deudas con la bola de nieve</h3>
               <p>Elimina tus deudas de menor a mayor (excepto la hipoteca) y gana impulso.</p>
             </div>
+            <span class="escalera__barra" aria-hidden="true">2</span>
           </li>
-          <li class="pasos__item">
+          <li class="escalera__paso">
             <div>
-              <strong>Completa un fondo de emergencia de 3 a 6 meses</strong>
+              <h3>Completa un fondo de emergencia de 3 a 6 meses</h3>
               <p>Ahorra el equivalente a 3–6 meses de gastos para una verdadera tranquilidad.</p>
             </div>
+            <span class="escalera__barra" aria-hidden="true">3</span>
           </li>
-          <li class="pasos__item">
+          <li class="escalera__paso">
             <div>
-              <strong>Invierte el 15% de tus ingresos para el retiro</strong>
+              <h3>Invierte el 15% de tus ingresos para el retiro</h3>
               <p>Construye tu futuro invirtiendo de forma constante y con propósito.</p>
             </div>
+            <span class="escalera__barra" aria-hidden="true">4</span>
           </li>
-          <li class="pasos__item">
+          <li class="escalera__paso">
             <div>
-              <strong>Ahorra para la universidad de tus hijos</strong>
+              <h3>Ahorra para la universidad de tus hijos</h3>
               <p>Prepara la educación de tus hijos sin hipotecar tu propio retiro.</p>
             </div>
+            <span class="escalera__barra" aria-hidden="true">5</span>
           </li>
-          <li class="pasos__item">
+          <li class="escalera__paso">
             <div>
-              <strong>Paga tu casa por completo</strong>
+              <h3>Paga tu casa por completo</h3>
               <p>Elimina la hipoteca y vive en una casa que es 100% tuya.</p>
             </div>
+            <span class="escalera__barra" aria-hidden="true">6</span>
           </li>
-          <li class="pasos__item">
+          <li class="escalera__paso">
             <div>
-              <strong>Construye riqueza y da con generosidad</strong>
+              <h3>Construye riqueza y da con generosidad</h3>
               <p>Con libertad financiera plena, tu dinero sirve a tu familia y a los demás.</p>
             </div>
+            <span class="escalera__barra" aria-hidden="true">7</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <div class="franja">
+      <div class="contenedor">
+        <p>¿No sabes en qué paso estás? Responde 9 preguntas y descúbrelo.</p>
+        <a href="herramientas/diagnostico.html">Haz el diagnóstico gratis</a>
+      </div>
+    </div>
+
+    <!-- ===== Cómo funciona el coaching ===== -->
+    <section class="seccion seccion--blanca">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <h2>Tu coaching en 3 pasos sencillos</h2>
+        </div>
+        <ol class="proceso">
+          <li>
+            <h3>1. Agenda tu sesión</h3>
+            <p>Elige el día y la hora que mejor te convengan. Todo el proceso de agenda y pago es en línea, sin complicaciones.</p>
+          </li>
+          <li>
+            <h3>2. Creamos tu plan</h3>
+            <p>En tu sesión revisamos tu situación real: ingresos, deudas y metas. Sales con un plan escrito, concreto y a tu medida.</p>
+          </li>
+          <li>
+            <h3>3. Seguimiento y resultados</h3>
+            <p>Te acompaño en el camino: revisamos avances, ajustamos el presupuesto y celebramos cada deuda eliminada.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- ===== Presentación / señales de confianza ===== -->
+    <!-- ===== Qué esperar de la primera sesión ===== -->
     <section class="seccion">
-      <div class="contenedor">
-        <div class="presentacion">
-          <img class="presentacion__foto" src="img/foto-coach.jpg" alt="Iván García, coach financiero" width="180" height="180">
-          <div class="presentacion__cuerpo">
-            <span class="etiqueta">Tu coach</span>
-            <p class="presentacion__nombre">Iván García <span>· Coach financiero entrenado por Ramsey Solutions</span></p>
-            <p class="presentacion__texto">Trabajo uno a uno, por videollamada, con familias hispanas en Nueva Jersey y en todo Estados Unidos. No vendo productos financieros ni recibo comisiones: mi único trabajo es que tú tengas un plan y lo sostengas.</p>
-            <a class="presentacion__enlace" href="sobre-mi.html">Conoce mi historia →</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Cómo funciona el coaching ===== -->
-    <section class="seccion seccion--blanca">
-      <div class="contenedor">
-        <div class="seccion__encabezado seccion__encabezado--centrado">
-          <span class="etiqueta">Cómo funciona</span>
-          <h2>Tu coaching en 3 pasos sencillos</h2>
-        </div>
-        <div class="rejilla rejilla--3">
-          <div class="tarjeta">
-            <p class="proceso__numero" aria-hidden="true">01</p>
-            <h3>Agenda tu sesión</h3>
-            <p>Elige el día y la hora que mejor te convengan. Todo el proceso de agenda y pago es en línea, sin complicaciones.</p>
-          </div>
-          <div class="tarjeta">
-            <p class="proceso__numero" aria-hidden="true">02</p>
-            <h3>Creamos tu plan</h3>
-            <p>En tu sesión revisamos tu situación real: ingresos, deudas y metas. Sales con un plan escrito, concreto y a tu medida.</p>
-          </div>
-          <div class="tarjeta">
-            <p class="proceso__numero" aria-hidden="true">03</p>
-            <h3>Seguimiento y resultados</h3>
-            <p>Te acompaño en el camino: revisamos avances, ajustamos el presupuesto y celebramos cada deuda eliminada.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Qué esperar ===== -->
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="seccion__encabezado seccion__encabezado--centrado">
-          <span class="etiqueta">Qué esperar</span>
+      <div class="contenedor dos dos--centro">
+        <div>
           <h2>Lo que te llevas de tu primera sesión</h2>
-        </div>
-        <div class="rejilla rejilla--3">
-          <div class="tarjeta">
-            <h3>Un presupuesto que sí funciona</h3>
-            <p>Salimos con tu presupuesto base cero armado dólar por dólar, sobre tus números reales, no sobre una plantilla genérica.</p>
-          </div>
-          <div class="tarjeta">
-            <h3>Tu plan de deudas por escrito</h3>
-            <p>Tus deudas ordenadas con el método bola de nieve, con el orden de pago y las fechas definidas. Sabes exactamente qué sigue.</p>
-          </div>
-          <div class="tarjeta">
-            <h3>Alguien que no te vende nada</h3>
-            <p>Soy coach financiero entrenado por Ramsey Solutions. No vendo seguros, inversiones ni créditos, y no recibo comisiones. Mi único trabajo es que tú tengas claridad y control.</p>
+          <div class="lista-sesion">
+            <div>
+              <h3>Un presupuesto que sí funciona</h3>
+              <p>Salimos con tu presupuesto base cero armado dólar por dólar, sobre tus números reales, no sobre una plantilla genérica.</p>
+            </div>
+            <div>
+              <h3>Tu plan de deudas por escrito</h3>
+              <p>Tus deudas ordenadas con el método bola de nieve, con el orden de pago y las fechas definidas. Sabes exactamente qué sigue.</p>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ===== Para iglesias ===== -->
-    <section class="seccion seccion--blanca">
-      <div class="contenedor">
-        <div class="tarjeta tarjeta--oscura" style="display: grid; gap: 1rem; padding: 2.5rem;">
-          <span class="etiqueta etiqueta--teal">También para congregaciones</span>
-          <h2 style="max-width: 26ch;">¿Eres pastor, tesorero o parte de una junta administrativa?</h2>
-          <p style="max-width: 65ch; margin-bottom: 0.5rem;">Las iglesias también necesitan finanzas sanas. Con los 7 pasos de bebé para iglesias, acompaño a congregaciones a ordenar sus finanzas, salir de deudas y financiar la misión sin depender de préstamos.</p>
-          <div>
-            <a class="boton boton--teal" href="iglesias.html">Conocer el plan para iglesias</a>
+        <!-- Ejemplo ilustrativo: los largos de las barras se definen en css/styles.css (.plan__deudas) -->
+        <figure class="plan">
+          <div class="plan__encabezado">
+            <p>Plan de salida de deudas</p>
+            <p>Ejemplo ilustrativo</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Testimonios (historias reales, con permiso) ===== -->
-    <section class="seccion">
-      <div class="contenedor">
-        <div class="seccion__encabezado seccion__encabezado--centrado">
-          <span class="etiqueta">Historias reales</span>
-          <h2>Familias que ya están saliendo de deudas</h2>
-        </div>
-        <figure class="testimonio">
-          <blockquote class="testimonio__cita">Antes, nuestra situación financiera se veía difícil; nos preocupaba que la deuda se siguiera acumulando y el tiempo que nos tomaría terminar de pagar. Desde que empezamos, la forma de administrar el dinero cambió: el presupuesto es de mucha ayuda y ahora el dinero nos rinde más. Ya tenemos un fondo de emergencia de $1,000 y pagamos nuestra deuda más pequeña en julio. Nos sentimos más tranquilos porque todo va marchando bien y estamos saliendo de deudas. A quien va empezando le decimos: trabajen juntos en pareja y sean persistentes. Le damos gracias a Dios y a Iván por ayudarnos con nuestra situación financiera.</blockquote>
-          <figcaption class="testimonio__autor">Familia Guardado · Elizabeth, NJ</figcaption>
+          <p class="plan__cifra">$500 <span>al mes</span></p>
+          <p>Es lo que muchas familias descubren que ya tienen disponible al armar su primer presupuesto base cero: dinero que se iba sin rumbo y ahora ataca la deuda.</p>
+          <ol class="plan__deudas">
+            <li><p>Deuda más pequeña <strong>Se paga primero</strong></p><div class="plan__barra"></div></li>
+            <li><p>Segunda deuda</p><div class="plan__barra"></div></li>
+            <li><p>Tercera deuda</p><div class="plan__barra"></div></li>
+            <li><p>Deuda más grande <span>Se paga al final</span></p><div class="plan__barra"></div></li>
+          </ol>
+          <figcaption class="plan__nota">Escenario ilustrativo, no una promesa de resultados. Cada situación es distinta.</figcaption>
         </figure>
       </div>
     </section>
 
+    <!-- ===== Testimonio (historia real, con permiso) ===== -->
+    <section class="seccion seccion--blanca">
+      <figure class="contenedor dos">
+        <div>
+          <h2 class="testimonio__titulo">Familias que ya están saliendo de deudas</h2>
+          <p class="testimonio__destacado">«Ya tenemos un fondo de emergencia de $1,000 y pagamos nuestra deuda más pequeña en julio».</p>
+        </div>
+        <div>
+          <blockquote class="testimonio__cita">Antes, nuestra situación financiera se veía difícil; nos preocupaba que la deuda se siguiera acumulando y el tiempo que nos tomaría terminar de pagar. Desde que empezamos, la forma de administrar el dinero cambió: el presupuesto es de mucha ayuda y ahora el dinero nos rinde más. Ya tenemos un fondo de emergencia de $1,000 y pagamos nuestra deuda más pequeña en julio. Nos sentimos más tranquilos porque todo va marchando bien y estamos saliendo de deudas. A quien va empezando le decimos: trabajen juntos en pareja y sean persistentes. Le damos gracias a Dios y a Iván por ayudarnos con nuestra situación financiera.</blockquote>
+          <figcaption class="testimonio__autor"><strong>Familia Guardado</strong> Elizabeth, NJ</figcaption>
+        </div>
+      </figure>
+    </section>
+
+    <!-- ===== Para iglesias ===== -->
+    <section class="seccion">
+      <div class="contenedor dos invitacion">
+        <h2>¿Eres pastor, tesorero o parte de una junta administrativa?</h2>
+        <div>
+          <p>Las iglesias también necesitan finanzas sanas. Con los 7 pasos de bebé para iglesias, acompaño a congregaciones a ordenar sus finanzas, salir de deudas y financiar la misión sin depender de préstamos.</p>
+          <a class="boton boton--claro" href="iglesias.html">Conocer el plan para iglesias</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== CTA final ===== -->
-    <section class="seccion--oscura cta-final">
-      <div class="contenedor">
-        <span class="etiqueta etiqueta--teal">Da el primer paso</span>
+    <section class="cta-final">
+      <div class="contenedor dos dos--abajo">
         <h2>Tu libertad financiera empieza con una conversación</h2>
-        <p>Agenda tu sesión inicial hoy y descubre lo que un plan claro puede hacer por tu familia.</p>
-        <a class="boton boton--teal" href="contacto.html#agendar">Agenda tu consulta gratis</a>
+        <div>
+          <p>Agenda tu sesión inicial hoy y descubre lo que un plan claro puede hacer por tu familia.</p>
+          <div class="cta-final__acciones">
+            <a class="boton boton--primario" href="contacto.html#agendar">Agenda tu consulta gratis</a>
+            <a href="https://wa.me/18622732134?text=Hola%20Iv%C3%A1n%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20coaching" rel="noopener">Escríbeme por WhatsApp</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -290,7 +298,7 @@
       <div class="footer__rejilla">
         <div>
           <p class="footer__marca">
-            <img class="footer__logo" src="img/logo-jf-claro.png" alt="" width="30" height="30">
+            <img class="footer__logo" src="img/logo-jf-claro.png" alt="" width="34" height="33">
             Jubileo Financiero
           </p>
           <p>Coaching financiero personal en español. Un plan probado para salir de deudas, presupuestar con propósito y construir libertad.</p>
@@ -298,7 +306,6 @@
         <nav aria-label="Navegación">
           <h2 class="footer__titulo">Navegación</h2>
           <ul class="footer__lista">
-            <li><a href="index.html">Inicio</a></li>
             <li><a href="sobre-mi.html">Sobre mí</a></li>
             <li><a href="servicios.html">Servicios</a></li>
             <li><a href="iglesias.html">Iglesias</a></li>
@@ -313,13 +320,6 @@
             <li><a href="aliados.html">Red de aliados</a></li>
           </ul>
         </nav>
-        <nav aria-label="Legal">
-          <h2 class="footer__titulo">Legal</h2>
-          <ul class="footer__lista footer__lista--legal">
-            <li><a href="privacidad.html">Aviso de privacidad</a></li>
-            <li><a href="terminos.html">Términos del servicio</a></li>
-          </ul>
-        </nav>
         <div>
           <h2 class="footer__titulo">Contacto</h2>
           <ul class="footer__lista">
@@ -329,8 +329,13 @@
           </ul>
         </div>
       </div>
-      <p class="footer__descargo">Jubileo Financiero es una práctica independiente. Iván García es un coach financiero entrenado por Ramsey Solutions, pero no es empleado de Ramsey Solutions ni habla en su nombre.</p>
-      <p class="footer__copy">© <span id="anio-actual">2026</span> Jubileo Financiero. Todos los derechos reservados.</p>
+      <div class="footer__final">
+        <p class="footer__descargo">Jubileo Financiero es una práctica independiente. Iván García es un coach financiero entrenado por Ramsey Solutions, pero no es empleado de Ramsey Solutions ni habla en su nombre.</p>
+        <div class="footer__copy">
+          <p>© <span id="anio-actual">2026</span> Jubileo Financiero. Todos los derechos reservados.</p>
+          <p class="footer__legal"><a href="privacidad.html">Aviso de privacidad</a> <a href="terminos.html">Términos del servicio</a></p>
+        </div>
+      </div>
     </div>
   </footer>
 

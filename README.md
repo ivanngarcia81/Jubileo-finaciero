@@ -32,7 +32,7 @@ Sitio web estático (HTML, CSS y JavaScript vanilla, sin frameworks ni build too
 │   └── credito.html            # Guía: el crédito no mide tu éxito
 ├── css/styles.css              # Todos los estilos (paleta, componentes, responsive)
 ├── js/
-│   ├── main.js                 # Menú hamburguesa y año del footer
+│   ├── main.js                 # Menú hamburguesa, submenú "Recursos" y año del footer
 │   ├── diagnostico.js          # Lógica del quiz de diagnóstico
 │   ├── reto.js                 # Tracker de 30 días (guarda en localStorage)
 │   ├── remesas.js              # Cálculos del planificador de remesas
@@ -51,7 +51,7 @@ Ya está configurado como **Iván García** en el descargo del footer de todas l
 
 ### Precios (servicios.html)
 
-Los precios viven en la sección `id="precios"` de `servicios.html`, uno por tarjeta, en las líneas con la clase `precio-tarjeta__monto` (Gratis, $199, $349 con referencia $398 tachada, $499, $199, Cotización). Edita el monto directamente en el HTML de cada tarjeta.
+Los precios viven en la sección `id="precios"` de `servicios.html`, uno por tarjeta, en las líneas con la clase `precio-tarjeta__monto` (Gratis, $199, $349, $499, $199, Cotización). Edita el monto directamente en el HTML de cada opción.
 
 ### Acuity Scheduling (ya configurado)
 
@@ -86,7 +86,7 @@ Ya configurados en `contacto.html` y en el footer de todas las páginas:
 
 ### Testimonios (index.html)
 
-Los 3 testimonios de la sección "Historias reales de libertad financiera" son placeholders realistas. Reemplaza el texto, el nombre, el detalle y la letra del avatar (la inicial del nombre) por testimonios reales — siempre con permiso de tus clientes.
+El testimonio de la sección "Familias que ya están saliendo de deudas" es real y se publica con permiso. La frase grande (`testimonio__destacado`) es una cita exacta del texto completo (`testimonio__cita`): si cambias uno, revisa el otro. Publica solo testimonios reales y con permiso de tus clientes.
 
 ### Open Graph / dominio
 
@@ -98,7 +98,7 @@ El dominio de ejemplo `https://www.jubileofinanciero.com` aparece en varios luga
 
 ### Página "Sobre mí" (sobre-mi.html)
 
-La historia del coach y su foto (`img/foto-coach.jpg`) ya están integradas. Para editar la historia, modifica los tres párrafos dentro de `<article class="articulo">` en `sobre-mi.html`. Para cambiar la foto, reemplaza `img/foto-coach.jpg` manteniendo el mismo nombre.
+La historia del coach y su foto (`img/foto-coach.jpg`) ya están integradas. Para editar la historia, modifica los tres párrafos dentro de `<article class="historia">` en `sobre-mi.html`. Para cambiar la foto, reemplaza `img/foto-coach.jpg` manteniendo el mismo nombre.
 
 ### Imagen para redes sociales (og-image.png)
 
@@ -119,7 +119,7 @@ Los datos de la red viven en **`js/aliados-data.js`** — nunca en el HTML. Al i
    - `<title>` y `<meta name="description">` (únicos por artículo),
    - las etiquetas Open Graph (`og:title`, `og:description`, `og:url`),
    - el `<h1>`, la fecha (`<time datetime="AAAA-MM-DD">`) y el contenido dentro de `<article class="articulo">`.
-3. Agrega una tarjeta del artículo en `blog.html`: copia un bloque `<article class="tarjeta articulo-tarjeta">...</article>` existente, y actualiza título, enlace, fecha y extracto.
+3. Agrega el artículo en `blog.html`: copia un bloque `<article class="articulo-fila">...</article>` existente, pégalo de primero en la lista y actualiza título, enlace, fecha y extracto. El primero de la lista se muestra más grande automáticamente.
 4. Los artículos viven en `/blog/`, así que sus rutas internas usan `../` (por ejemplo `../css/styles.css`, `../index.html`). Si duplicas un artículo existente, esto ya queda correcto.
 
 ## 3. Publicar el sitio
@@ -146,7 +146,9 @@ Los datos de la red viven en **`js/aliados-data.js`** — nunca en el HTML. Al i
 
 ## Notas de diseño
 
-- **Paleta:** negro carbón `#0C0F10`, gris claro de fondo `#EEEFF1`, blanco `#FFFFFF`, acento teal `#0FBFA6`, gris medio `#8A9094`. Definida como variables CSS al inicio de `css/styles.css` (`:root`) — cámbiala ahí si quieres ajustar la marca.
+- **Paleta:** negro carbón `#0C0F10`, gris claro `#EEEFF1`, blanco `#FFFFFF`, acento teal `#0FBFA6`. Para texto teal sobre fondo claro se usa `#0A6F60`, que sí tiene contraste suficiente. Definida como variables CSS al inicio de `css/styles.css` (`:root`) — cámbiala ahí si quieres ajustar la marca.
 - **Tipografía:** Playfair Display (títulos y cifras) e Inter (cuerpo y UI), cargadas desde Google Fonts.
-- **Responsive:** enfoque mobile-first con menú hamburguesa por debajo de 860px de ancho.
+- **Tarjetas solo donde hacen falta:** la información se separa con líneas (`.puntos` / `.punto`); las tarjetas (`.tarjeta`) quedan para formularios, resultados y precios.
+- **Header y footer:** se repiten en cada página HTML. Herramientas, Blog y Red de aliados viven en el submenú "Recursos". Si agregas una página, actualiza el menú en todos los archivos.
+- **Responsive:** enfoque mobile-first con menú hamburguesa por debajo de 960px de ancho.
 - **Sin imágenes de stock:** todo lo visual son fondos de color, gradientes sutiles e iconos SVG inline (con `aria-hidden` o textos alternativos según corresponda).
