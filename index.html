@@ -10,7 +10,7 @@
   <meta property="og:description" content="Sal de deudas y toma control de tu dinero con un plan probado. Coaching financiero personal en español.">
   <meta property="og:url" content="https://jubileofinanciero.com/">
   <link rel="canonical" href="https://jubileofinanciero.com/">
-  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale" content="es_US">
   <meta property="og:image" content="https://jubileofinanciero.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Jubileo Financiero — Coaching financiero personal en español">
@@ -27,18 +27,80 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Jubileo Financiero",
-    "description": "Coaching financiero personal en español basado en los 7 pasos de bebé. Un plan probado para salir de deudas, presupuestar con propósito y construir libertad.",
-    "url": "https://jubileofinanciero.com/",
-    "email": "hola@jubileofinanciero.com",
-    "telephone": "+1-862-273-2134",
-    "priceRange": "$$",
-    "availableLanguage": "es",
-    "knowsLanguage": "es",
-    "areaServed": ["Estados Unidos", "Nueva Jersey"],
-    "founder": { "@type": "Person", "name": "Iván García" },
-    "sameAs": []
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://jubileofinanciero.com/#negocio",
+        "name": "Jubileo Financiero",
+        "description": "Coaching financiero personal en español basado en los 7 pasos de bebé. Un plan probado para salir de deudas, presupuestar con propósito y construir libertad.",
+        "url": "https://jubileofinanciero.com/",
+        "logo": "https://jubileofinanciero.com/img/logo-jf.png",
+        "image": "https://jubileofinanciero.com/og-image.png",
+        "email": "hola@jubileofinanciero.com",
+        "telephone": "+1-862-273-2134",
+        "priceRange": "$$",
+        "availableLanguage": "es",
+        "knowsLanguage": "es",
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Estados Unidos"
+          },
+          {
+            "@type": "State",
+            "name": "Nueva Jersey"
+          }
+        ],
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "founder": {
+          "@id": "https://jubileofinanciero.com/sobre-mi.html#ivan-garcia"
+        },
+        "review": {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Familia Guardado"
+          },
+          "inLanguage": "es",
+          "reviewBody": "Antes, nuestra situación financiera se veía difícil; nos preocupaba que la deuda se siguiera acumulando y el tiempo que nos tomaría terminar de pagar. Desde que empezamos, la forma de administrar el dinero cambió: el presupuesto es de mucha ayuda y ahora el dinero nos rinde más. Ya tenemos un fondo de emergencia de $1,000 y pagamos nuestra deuda más pequeña en julio. Nos sentimos más tranquilos porque todo va marchando bien y estamos saliendo de deudas. A quien va empezando le decimos: trabajen juntos en pareja y sean persistentes. Le damos gracias a Dios y a Iván por ayudarnos con nuestra situación financiera."
+        },
+        "sameAs": []
+      },
+      {
+        "@type": "Person",
+        "@id": "https://jubileofinanciero.com/sobre-mi.html#ivan-garcia",
+        "name": "Iván García",
+        "jobTitle": "Coach financiero",
+        "description": "Coach financiero entrenado por Ramsey Solutions. Ayuda a familias hispanas a salir de deudas y tomar control de su dinero.",
+        "url": "https://jubileofinanciero.com/sobre-mi.html",
+        "image": "https://jubileofinanciero.com/img/foto-coach.jpg",
+        "knowsLanguage": "es",
+        "worksFor": {
+          "@id": "https://jubileofinanciero.com/#negocio"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://jubileofinanciero.com/#sitio",
+        "url": "https://jubileofinanciero.com/",
+        "name": "Jubileo Financiero",
+        "inLanguage": "es",
+        "publisher": {
+          "@id": "https://jubileofinanciero.com/#negocio"
+        }
+      }
+    ]
   }
   </script>
 </head>
