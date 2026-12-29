@@ -20,7 +20,8 @@ Sitio web estático (HTML, CSS y JavaScript vanilla, sin frameworks ni build too
 ├── favicon.svg                 # Ícono del sitio
 ├── og-image.png                # Imagen para compartir en redes (1200×630)
 ├── sitemap.xml                 # Mapa del sitio para buscadores
-├── robots.txt                  # Directivas para buscadores
+├── robots.txt                  # Directivas para buscadores y asistentes de IA
+├── llms.txt                    # Resumen del negocio en texto plano para asistentes de IA
 ├── blog/
 │   ├── comportamiento-y-deudas.html
 │   ├── presupuesto-base-cero.html
@@ -52,6 +53,10 @@ Ya está configurado como **Iván García** en el descargo del footer de todas l
 ### Precios (servicios.html)
 
 Los precios viven en la sección `id="precios"` de `servicios.html`, uno por tarjeta, en las líneas con la clase `precio-tarjeta__monto` (Gratis, $199, $349, $499, $199, Cotización). Edita el monto directamente en el HTML de cada opción.
+
+**Los precios también están escritos en otros dos lugares** que leen los buscadores y los asistentes de IA. Si cambias un precio, cámbialo en los tres para que no se contradigan:
+- el bloque `<script type="application/ld+json">` de tipo `Service` al inicio de `servicios.html` (campos `price`),
+- la sección "Precios" de `llms.txt`.
 
 ### Acuity Scheduling (ya configurado)
 
@@ -112,15 +117,28 @@ Se incluye una imagen de marca de 1200×630 px que aparece al compartir el sitio
 
 Los datos de la red viven en **`js/aliados-data.js`** — nunca en el HTML. Al inicio de ese archivo hay instrucciones completas en español. En resumen: busca la categoría, agrega un objeto con `nombre`, `especialidad`, `ciudad`, `idioma` y `contacto` dentro de su lista `profesionales`, y cambia el `estado` de `"en-formacion"` a `"activo"`. Mientras una categoría esté vacía, la página muestra el badge "Red en formación" automáticamente.
 
+### Visibilidad en buscadores y asistentes de IA (ChatGPT, Claude, Perplexity)
+
+El sitio ya incluye lo que necesitan para leerlo y citar bien sus datos:
+
+- **`robots.txt`** permite de forma explícita a los rastreadores de IA (entre ellos `OAI-SearchBot`, el de la búsqueda de ChatGPT).
+- **`llms.txt`** resume el negocio en texto plano: qué ofrece, precios, horario, contacto y páginas principales. Si cambias precios, horario, teléfono o servicios, actualízalo también ahí.
+- **Datos estructurados Schema.org** (bloques `application/ld+json`): el negocio, el coach y el testimonio en `index.html`; servicios, precios y preguntas frecuentes en `servicios.html`; el perfil del coach en `sobre-mi.html`; el servicio para iglesias en `iglesias.html`; y cada artículo del blog.
+- **Perfiles en otras plataformas:** cuando tengas perfil de Google Business, Facebook, Instagram, YouTube o LinkedIn, agrega sus direcciones en la lista `"sameAs": []` del bloque de `index.html`, por ejemplo `"sameAs": ["https://www.facebook.com/tu-pagina", "https://www.instagram.com/tu-usuario"]`.
+- **Testimonios:** el testimonio de `index.html` también está copiado en el campo `review` del mismo bloque. Si lo editas o agregas otro, mantén los dos textos iguales. Marca solo testimonios reales y visibles en la página.
+- **Horario:** si cambias el horario de `contacto.html`, cámbialo también en `openingHoursSpecification` (`index.html`) y en `llms.txt`.
+
 ## 2. Agregar artículos nuevos al blog
 
 1. Duplica cualquier archivo de `/blog/` (por ejemplo `presupuesto-base-cero.html`) y renómbralo con un slug descriptivo: `blog/mi-nuevo-articulo.html`.
 2. Edita en el nuevo archivo:
    - `<title>` y `<meta name="description">` (únicos por artículo),
    - las etiquetas Open Graph (`og:title`, `og:description`, `og:url`),
+   - el bloque `<script type="application/ld+json">`: `headline`, `description`, `datePublished`, las dos apariciones de la dirección del artículo (`url` y `mainEntityOfPage`) y el último elemento de la lista `BreadcrumbList` (`name` e `item`),
    - el `<h1>`, la fecha (`<time datetime="AAAA-MM-DD">`) y el contenido dentro de `<article class="articulo">`.
 3. Agrega el artículo en `blog.html`: copia un bloque `<article class="articulo-fila">...</article>` existente, pégalo de primero en la lista y actualiza título, enlace, fecha y extracto. El primero de la lista se muestra más grande automáticamente.
-4. Los artículos viven en `/blog/`, así que sus rutas internas usan `../` (por ejemplo `../css/styles.css`, `../index.html`). Si duplicas un artículo existente, esto ya queda correcto.
+4. Agrega el artículo en `sitemap.xml` (con su fecha en `<lastmod>`) y en la sección "Artículos" de `llms.txt`.
+5. Los artículos viven en `/blog/`, así que sus rutas internas usan `../` (por ejemplo `../css/styles.css`, `../index.html`). Si duplicas un artículo existente, esto ya queda correcto.
 
 ## 3. Publicar el sitio
 

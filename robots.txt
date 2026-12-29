@@ -1,4 +1,21 @@
+# Buscadores tradicionales: todo el sitio, salvo la página de gracias.
 User-agent: *
+Allow: /
+Disallow: /gracias.html
+
+# Buscadores y asistentes de IA (ChatGPT, Claude, Perplexity, Gemini, Apple):
+# permitidos de forma explícita. Para bloquear solo el uso de tu contenido en
+# entrenamiento sin salir de las respuestas de ChatGPT, mueve GPTBot y
+# Google-Extended a un grupo aparte con "Disallow: /".
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 Disallow: /gracias.html
 
