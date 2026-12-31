@@ -18,7 +18,7 @@ Sitio web estático (HTML, CSS y JavaScript vanilla, sin frameworks ni build too
 ├── gracias.html                # Página de gracias tras enviar el formulario
 ├── 404.html                    # Página de error personalizada
 ├── favicon.svg                 # Ícono del sitio
-├── og-image.png                # Imagen para compartir en redes (1200×630)
+├── og-image.jpg                # Imagen para compartir en redes (1200×630)
 ├── sitemap.xml                 # Mapa del sitio para buscadores
 ├── robots.txt                  # Directivas para buscadores y asistentes de IA
 ├── llms.txt                    # Resumen del negocio en texto plano para asistentes de IA
@@ -105,9 +105,9 @@ El dominio de ejemplo `https://www.jubileofinanciero.com` aparece en varios luga
 
 La historia del coach y su foto (`img/foto-coach.jpg`) ya están integradas. Para editar la historia, modifica los tres párrafos dentro de `<article class="historia">` en `sobre-mi.html`. Para cambiar la foto, reemplaza `img/foto-coach.jpg` manteniendo el mismo nombre.
 
-### Imagen para redes sociales (og-image.png)
+### Imagen para redes sociales (og-image.jpg)
 
-Se incluye una imagen de marca de 1200×630 px que aparece al compartir el sitio por WhatsApp, Facebook, etc. Si quieres personalizarla (por ejemplo, con tu foto), reemplaza el archivo `og-image.png` manteniendo el mismo nombre y tamaño.
+Se incluye una imagen de marca de 1200×630 px que aparece al compartir el sitio por WhatsApp, Facebook, etc. Si quieres personalizarla (por ejemplo, con tu foto), reemplaza el archivo `og-image.jpg` manteniendo el mismo nombre y tamaño.
 
 ### Página 404
 

@@ -2195,3 +2195,40 @@ p { margin-bottom: 1rem; }
 .pagina > main {
   flex-grow: 1;
 }
+
+/* ---------- Botón flotante de WhatsApp ----------
+   Queda por debajo del encabezado (z-index 100) para no tapar el menú abierto. */
+.whatsapp-flotante {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-width: 56px;
+  height: 56px;
+  border: 2px solid var(--blanco);
+  border-radius: 28px;
+  background: #25D366;
+  color: var(--carbon);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(12, 15, 16, 0.28);
+}
+
+.whatsapp-flotante:hover { background: #1FBD5A; color: var(--carbon); }
+.whatsapp-flotante__texto { display: none; }
+
+/* Espacio al final para que el botón no tape los enlaces del footer */
+.footer { padding-bottom: 5.5rem; }
+
+@media (min-width: 768px) {
+  .whatsapp-flotante { right: 1.5rem; bottom: 1.5rem; padding: 0 1.25rem 0 1rem; }
+  .whatsapp-flotante__texto { display: inline; }
+}
+
+@media print {
+  .whatsapp-flotante { display: none; }
+}
