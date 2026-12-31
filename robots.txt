@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 Disallow: /gracias.html
 
-# Buscadores y asistentes de IA (ChatGPT, Claude, Perplexity, Gemini, Apple):
+# Buscadores y asistentes de IA (ChatGPT, Claude, Perplexity, Gemini, Apple, Grok):
 # permitidos de forma explícita. Para bloquear solo el uso de tu contenido en
 # entrenamiento sin salir de las respuestas de ChatGPT, mueve GPTBot y
 # Google-Extended a un grupo aparte con "Disallow: /".
@@ -16,6 +16,9 @@ User-agent: Claude-User
 User-agent: PerplexityBot
 User-agent: Google-Extended
 User-agent: Applebot-Extended
+User-agent: GrokBot
+User-agent: xAI-SearchBot
+User-agent: GrokAgent
 Allow: /
 Disallow: /gracias.html
 
